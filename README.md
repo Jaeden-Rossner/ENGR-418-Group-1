@@ -1,2 +1,2 @@
-# ENGR-481-Group-1
+# "Crags-List"
 Repository for our ENGR 481 Course Project
