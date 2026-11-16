@@ -1,4 +1,4 @@
-Alloy,Ultimate Tensile Strength (MPa),Melting Completion (Deg C),Al,As,B,C,Ca,Ce,Co,Cr,Cu,Fe,La,Mg,Mn,Mo,N,Nb,Ni,O,P,Pb,S,Se,Si,Sn,Ta,Ti,V,W,Zn,Zr
+Alloy,UTS (MPa),Liquidus (Deg C),Al,As,B,C,Ca,Ce,Co,Cr,Cu,Fe,La,Mg,Mn,Mo,N,Nb,Ni,O,P,Pb,S,Se,Si,Sn,Ta,Ti,V,W,Zn,Zr
 "ACI-ASTM CA15 (SCS1,J91150) Cast Stainless Steel",700.0,1440.0,0.0,0.0,0.0,0.075,0.0,0.0,0.0,12.75,0.0,85.15,0.0,0.0,0.5,0.25,0.0,0.0,0.5,0.0,0.02,0.0,0.02,0.0,0.75,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 ACI-ASTM CA15M (J91151) Cast Stainless Steel,690.0,1450.0,0.0,0.0,0.0,0.075,0.0,0.0,0.0,12.75,0.0,85.25,0.0,0.0,0.5,0.575,0.0,0.0,0.5,0.0,0.02,0.0,0.02,0.0,0.325,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 ACI-ASTM CA28MWV (J91422) Cast Stainless Steel,1080.0,1470.0,0.0,0.0,0.0,0.24,0.0,0.0,0.0,11.75,0.0,83.6,0.0,0.0,0.75,1.1,0.0,0.0,0.75,0.0,0.015,0.0,0.015,0.0,0.5,0.0,0.0,0.0,0.25,1.1,0.0,0.0
