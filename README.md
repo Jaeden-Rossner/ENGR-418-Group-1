@@ -1,2 +1,2 @@
 # "Craigslist"
-Repository for our ENGR 481 Course Project
+Repository for our ENGR 418 Course Project
