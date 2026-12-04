@@ -47,8 +47,15 @@ There are four Jupyter notebooks presented in this directory. These notebooks fo
 - [<u>nonlinear_regression_and_related.ipynb:</u>](https://github.com/Jaeden-Rossner/ENGR-418-Group-1/blob/main/2-Notebooks/nonlinear_regression_and_related.ipynb) Implementation and evaluation of linear regression with non-linear feature engineering, multi-layer perceptron, and random forest with additional feature selection and engineering applied.
 
 ### 3-Figures
+Several figures generated from the code are presented here. The following figure names are discussed below:
+- _Correlation Matrix Heatmap.png:_ Pearson correlation of each feature and target with one another.
+- _PCA\_xxx.png:_ Validation mean squared error of a linear regression model over various PCA directions.
+- _Poly\_PCA\_xxx.png:_ Validation mean squared error of a linear regression model over various PCA directions and polynomial feature engineering degrees.
+- _RFR\_Importance\_xxx.png:_ Bar chart of feature importances to the random forest regression model.
+- _SFS\_RFR\_xxx.png:_ Validation mean squared error of a random forest regression model over various amounts of selected features.
 
 ### 4-Final_Models
+To evaluate the performance of the various models designed and trained in this study, select models that demonstrated potential in their category were saved and re-evaluated in [<u>final_tests.ipynb</u>](https://github.com/Jaeden-Rossner/ENGR-418-Group-1/blob/main/2-Notebooks/final_tests.ipynb) against the other selected models. Additionally, the Ultimate Tensile Strength models were evaluated against lab-collected data to demonstrate the real-world potential of the model.  
 
 ## Project Methodology
 Literature suggests the optimal model used to predict mechanical properties of alloys is *Random Forest Regression (RFR).* As this project aligns with the content covered in ENGR 418, which covers RFR later in the semester, Group 1 approached this regression problem by attempting to create and apply each kind of regression model learned in lecture to predict both Liquidus Temperature and UTS. This includes the following implementations of models:
@@ -57,11 +64,12 @@ Literature suggests the optimal model used to predict mechanical properties of a
 - **Type 3:** Linear Regression with Sequential Feature Selection
 - **Type 4:** Linear Regression with Primary Component Analysis (PCA)
 - **Type 5:** Linear Regression with PCA, Polynomial Feature Engineering, and Cross-Validation
-- **Type 6:** Multi-Layer Perception with PCA and Cross-Validation
-- **Type 7:** Random Forest Regression with Randomized Search and Cross-Validation
-- **Type 8:** Random Forest Regression with PCA, Randomized Search, and Cross-Validation
-- **Type 9:** Random Forest Regression with Sequential Feature Selection and Cross-Validation
+- **Type 6:** Multi-layer Perceptron with Cross-Validation
+- **Type 7:** Multi-Layer Perceptron with PCA and Cross-Validation
+- **Type 8:** Random Forest Regression with Randomized Search and Cross-Validation
+- **Type 9:** Random Forest Regression with PCA, Randomized Search, and Cross-Validation
+- **Type 10:** Random Forest Regression with Sequential Feature Selection and Cross-Validation
 
 All of these models were trained on **80%** of the data, and validated on the remaining **20%.** In the cases where Cross-Validation was implemented, K-Fold Cross Validation was implemented using 5 folds on **80%** of the data for training and validation. The remaining **20%** was used to test the model after cross validating.
 
-The specific model planning and tuning is discussed within the specific notebooks corresponding to the model types. Models typed 1 through 4 are included in [<u>linear_regression_and_related.ipynb</u>](https://github.com/Jaeden-Rossner/ENGR-418-Group-1/blob/main/2-Notebooks/linear_regression_and_related.ipynb) and models typed 5 through 7 are included in [<u>nonlinear_regression_and_related.ipynb</u>](https://github.com/Jaeden-Rossner/ENGR-418-Group-1/blob/main/2-Notebooks/nonlinear_regression_and_related.ipynb).
+The specific model planning and tuning is discussed within the specific notebooks corresponding to the model types. Models typed 1 through 4 are included in [<u>linear_regression_and_related.ipynb</u>](https://github.com/Jaeden-Rossner/ENGR-418-Group-1/blob/main/2-Notebooks/linear_regression_and_related.ipynb) and models typed 5 through 10 are included in [<u>nonlinear_regression_and_related.ipynb</u>](https://github.com/Jaeden-Rossner/ENGR-418-Group-1/blob/main/2-Notebooks/nonlinear_regression_and_related.ipynb).
