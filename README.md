@@ -61,7 +61,7 @@ To evaluate the performance of the various models designed and trained in this s
 Literature suggests the optimal model used to predict mechanical properties of alloys is *Random Forest Regression (RFR).* As this project aligns with the content covered in ENGR 418, which covers RFR later in the semester, Group 1 approached this regression problem by attempting to create and apply each kind of regression model learned in lecture to predict both Liquidus Temperature and UTS. This includes the following implementations of models:
 - **Type 1:** Simple Linear Regression (Trained on all 30 elements)
 - **Type 2:** Simple Linear Regression (Trained on the top 8 correlated elements)
-- **Type 3:** Linear Regression with Sequential Feature Selection
+- **Type 3:** Linear Regression with Sequential Feature Selection and brute-force iteration for hyperparameter optimization
 - **Type 4:** Linear Regression with Primary Component Analysis (PCA), Cross-Validation, and brute-force iteration for hyperparameter optimization
 - **Type 5:** Linear Regression with PCA, Polynomial Feature Engineering, Cross-Validation, and brute-force iteration for hyperparameter optimization
 - **Type 6:** Multilayer Perceptron with Cross-Validation and brute-force iteration for hyperparameter optimization
